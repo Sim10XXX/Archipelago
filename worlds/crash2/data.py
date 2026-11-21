@@ -858,7 +858,7 @@ abilitylockrules = [
     {
         "Name": "Pack Attack Third Checkpoint Part 1",
         "Lunatic": "",
-        "Normal": "Slide + ( SlideJump + HighJumpSpin || SlideSpin ) || GroundSpin || JumpSpin || CrouchJump + HighJumpSpin",
+        "Normal": "Slide + ( SlideJump + HighJumpSpin || SlideSpin ) || GroundSpin || JumpSpin || CrouchJump + HighJumpSpin || Jetpack",
         "Wumpa": [6]
     },
     {
